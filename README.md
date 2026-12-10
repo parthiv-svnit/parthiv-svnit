@@ -103,16 +103,21 @@ open multiple screens, sync clipboard and move files at full speed over **USB, W
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=parthiv-svnit&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthiv-svnit&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages"/>
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="profile details"/>
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="stats"/>
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="most commit language"/>
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="repos per language"/>
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="productive time"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=parthiv-svnit&theme=tokyonight&hide_border=true" alt="streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parthiv-svnit&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph"/>
 </p>
 
 ---
