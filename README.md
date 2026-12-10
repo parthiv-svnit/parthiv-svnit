@@ -16,86 +16,45 @@
   <img src="https://img.shields.io/badge/Open_to-Summer_%E2%80%9927_Internships-2ea44f?style=flat-square" alt="open to internships"/>
 </p>
 
----
+<br/>
 
 ## 👋 About Me
 
-<table>
-<tr>
-<td width="55%" valign="top">
+I'm **Parthiv**, a 3rd-year **B.Tech in Artificial Intelligence** student at **SVNIT Surat** (batch of '28). I like turning ideas into apps people actually use, from realtime web apps to tools that make a phone and a PC work as one.
 
-- 🎓 **B.Tech in Artificial Intelligence** @ SVNIT Surat, 3rd year (batch of '28)
-- 💻 Aspiring **Software Engineer**: full-stack, realtime & cross-device apps
-- 🤖 Into **ML & AI agents**: imbalanced learning, calibration, multi-agent LLMs
-- 🔭 Currently shipping **Spoty-Fire** & **Ecosystem**
-- 🌐 Portfolio: **[parthiv-dave.vercel.app](https://parthiv-dave.vercel.app/)**
-- 💼 **Open to SWE / ML internships, Summer 2027**
+- 💻 **Software engineering:** full-stack, realtime and cross-device apps
+- 🤖 **ML & AI:** imbalanced learning, model calibration, multi-agent LLM systems
+- 🔭 **Currently building:** [Spoty-Fire](https://github.com/parthiv-svnit/spoty-fire) and [Ecosystem](https://github.com/parthiv-svnit/my_ecosystem)
+- 💼 **Looking for:** SWE / ML internships for **Summer 2027** · [portfolio ↗](https://parthiv-dave.vercel.app/)
 
-</td>
-<td width="45%" valign="top">
-
-```ts
-const parthiv = {
-  role:  "SWE · Full-Stack · AI/ML",
-  stack: ["TS", "Python", "Kotlin",
-          "Dart", "C++"],
-  focus: ["realtime apps",
-          "AI agents", "ML research"],
-  motto: "build it, ship it 🛠️",
-};
-```
-
-</td>
-</tr>
-</table>
+<br/>
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🔥 [Spoty-Fire](https://github.com/parthiv-svnit/spoty-fire) &nbsp;·&nbsp; [Live demo ↗](https://spoty-fire-parthiv-dave.vercel.app)
 
-#### 🔥 [Spoty-Fire](https://github.com/parthiv-svnit/spoty-fire)
-A premium music streaming app with **YouTube Music–grade search**, accounts, playlists, lyrics, and a
-**listen-together** mode that keeps phones, laptops and speakers in sync to within milliseconds.
+A premium music streaming app with **YouTube Music–grade search**, real accounts, playlists and lyrics. Its **listen-together** mode keeps phones, laptops and speakers in sync to within a few milliseconds.
 
-<p>
-<img src="https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=nextdotjs"/>
-<img src="https://img.shields.io/badge/React_19-149eca?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio"/>
-<img src="https://img.shields.io/badge/Prisma-2d3748?style=flat-square&logo=prisma"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-</p>
+<img src="https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=nextdotjs"/> <img src="https://img.shields.io/badge/React_19-149eca?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio"/> <img src="https://img.shields.io/badge/Prisma-2d3748?style=flat-square&logo=prisma"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
 
-**[▶ Live demo](https://spoty-fire-parthiv-dave.vercel.app)**
+<br/>
 
-</td>
-<td width="50%" valign="top">
+### 🌐 [Ecosystem](https://github.com/parthiv-svnit/my_ecosystem)
 
-#### 🌐 [Ecosystem](https://github.com/parthiv-svnit/my_ecosystem)
-Use your **Android phone and Windows PC as one setup** — view & control either device from the other,
-open multiple screens, sync clipboard and move files at full speed over **USB, Wi-Fi or the internet**.
+Use your **Android phone and Windows PC as one setup**: see and control either device from the other, open several screens at once, sync the clipboard and move files at full network speed over **USB, Wi-Fi or the internet**. Hardware H.264 streaming, adaptive bitrate, TLS with certificate pinning.
 
-<p>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/H.264_HW_encode-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
-<img src="https://img.shields.io/badge/TLS_+_pinning-222?style=flat-square&logo=letsencrypt"/>
-</p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 
-</td>
-</tr>
-</table>
+<br/>
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🛡️ [**AgenticRepo-Auditor**](https://github.com/parthiv-svnit/agentic_repo_auditor) | Multi-agent AI crew that audits code for quality issues and OWASP Top-10 security flaws | Python · CrewAI · Streamlit · Docker |
-| 📊 [**SS-UGO**](https://github.com/parthiv-svnit/ml_project_sem_5) | Research: semi-supervised, uncertainty-guided oversampling vs SMOTE, benchmarked on 87 imbalanced datasets | Python · scikit-learn · HDBSCAN · LaTeX |
-| ⚡ [**QuickDrop**](https://github.com/parthiv-svnit/file_transfer_mark-2) | Blazing-fast phone ↔ device file transfer over Wi-Fi / hotspot | Kotlin · Android |
-| 🎬 [**Desktop Video Player**](https://github.com/parthiv-svnit/video_player_python_mark-1) | Sleek libVLC-powered Windows player with glass UI, subtitle/audio tracks & seek-bar previews | Python · PyQt6 · FFmpeg |
+### ✨ More things I've built
 
----
+- 🛡️ **[AgenticRepo-Auditor](https://github.com/parthiv-svnit/agentic_repo_auditor)**: a crew of AI agents that reviews code for quality issues and OWASP Top-10 security flaws.<br/><sub>`Python` · `CrewAI` · `Streamlit` · `Docker`</sub>
+- 📊 **[SS-UGO](https://github.com/parthiv-svnit/ml_project_sem_5)**: research on semi-supervised, uncertainty-guided oversampling, benchmarked against SMOTE on 87 imbalanced datasets.<br/><sub>`Python` · `scikit-learn` · `HDBSCAN` · `LaTeX`</sub>
+- ⚡ **[QuickDrop](https://github.com/parthiv-svnit/file_transfer_mark-2)**: fast phone-to-device file transfer over Wi-Fi or a hotspot.<br/><sub>`Kotlin` · `Android`</sub>
+- 🎬 **[Desktop Video Player](https://github.com/parthiv-svnit/video_player_python_mark-1)**: a sleek libVLC-powered Windows player with a glass UI, track switching and seek-bar previews.<br/><sub>`Python` · `PyQt6` · `FFmpeg`</sub>
+
+<br/>
 
 ## 🛠️ Tech Stack
 
@@ -120,15 +79,15 @@ open multiple screens, sync clipboard and move files at full speed over **USB, W
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
----
+<br/>
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="./assets/dashboard.svg" width="100%" alt="GitHub stats dashboard: 3D contribution calendar, stats, top languages and commit times"/>
+  <img src="./assets/dashboard.svg" width="100%" alt="GitHub activity: contributions, streaks, contribution heatmap, languages and commits by hour"/>
 </p>
 
----
+<br/>
 
 ## 🐍 Contribution Snake
 
