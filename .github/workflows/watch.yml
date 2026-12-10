@@ -26,8 +26,10 @@ jobs:
           OWNER: ${{ github.repository_owner }}
           REPO: ${{ github.repository }}
         run: |
-          last_activity=$(gh api "users/$OWNER/events/public?per_page=50" \
-            --jq '[.[] | select(.type=="PushEvent" or .type=="CreateEvent" or .type=="PullRequestEvent" or .type=="PublicEvent")][0].created_at // ""')
+          # Most recent push to any of your repos (except this profile repo,
+          # which the bot updates itself).
+          last_activity=$(gh api "users/$OWNER/repos?sort=pushed&per_page=10&type=owner" \
+            --jq "[.[] | select(.full_name != \"$REPO\") | .pushed_at] | max // \"\"")
           last_build=$(gh api "repos/$REPO/actions/workflows/stats.yml/runs?per_page=1" \
             --jq '.workflow_runs[0].created_at // ""')
           echo "last activity: $last_activity"
