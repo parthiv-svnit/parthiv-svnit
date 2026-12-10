@@ -6,7 +6,7 @@
   "strongColor": "#70a5fd",
   "weakColor": "#38bdae",
   "radarColor": "#bf91f3",
-  "growingAnimation": true,
+  "growingAnimation": false,
   "saturation": "60%",
   "contribLightness": ["22%", "32%", "40%", "48%", "58%"],
   "duration": "10s",

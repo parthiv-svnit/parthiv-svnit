@@ -1,0 +1,41 @@
+name: Watch for new activity
+
+# Runs every 5 minutes (GitHub may delay it a few minutes). If you pushed to any
+# public repo since the last dashboard build, it rebuilds the stats and snake.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: watch
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Trigger rebuild if there is new activity
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+          REPO: ${{ github.repository }}
+        run: |
+          last_activity=$(gh api "users/$OWNER/events/public?per_page=50" \
+            --jq '[.[] | select(.type=="PushEvent" or .type=="CreateEvent" or .type=="PullRequestEvent" or .type=="PublicEvent")][0].created_at // ""')
+          last_build=$(gh api "repos/$REPO/actions/workflows/stats.yml/runs?per_page=1" \
+            --jq '.workflow_runs[0].created_at // ""')
+          echo "last activity: $last_activity"
+          echo "last build:    $last_build"
+          if [[ -n "$last_activity" && "$last_activity" > "$last_build" ]]; then
+            echo "New activity found, rebuilding."
+            gh workflow run stats.yml -R "$REPO"
+            gh workflow run snake.yml -R "$REPO"
+          else
+            echo "Nothing new."
+          fi
