@@ -5,13 +5,15 @@
 
 <p align="center">
   <a href="https://github.com/parthiv-svnit">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=B.Tech+AI+%40+SVNIT+Surat+%F0%9F%8E%93;Full-stack+apps+that+feel+native+%E2%9A%A1;AI+agents+%26+ML+research+%F0%9F%A4%96;Phone+%E2%86%94+PC%2C+in+real+time+%F0%9F%93%B1%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=B.Tech+AI+%40+SVNIT+Surat+%E2%80%9928+%F0%9F%8E%93;Open+to+Summer+%E2%80%9927+SWE%2FML+internships+%F0%9F%9A%80;Full-stack+apps+that+feel+native+%E2%9A%A1;AI+agents+%26+ML+research+%F0%9F%A4%96;Phone+%E2%86%94+PC%2C+in+real+time+%F0%9F%93%B1%F0%9F%92%BB" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=parthiv-svnit&label=Profile%20views&color=00d4ff&style=flat-square" alt="profile views"/>
   <img src="https://img.shields.io/github/followers/parthiv-svnit?label=Followers&style=flat-square&color=302b63&logo=github" alt="followers"/>
+  <a href="https://parthiv-dave.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-parthiv--dave.vercel.app-00d4ff?style=flat-square&logo=vercel&logoColor=white" alt="portfolio"/></a>
+  <img src="https://img.shields.io/badge/Open_to-Summer_%E2%80%9927_Internships-2ea44f?style=flat-square" alt="open to internships"/>
 </p>
 
 ---
@@ -21,10 +23,13 @@
 ```ts
 const parthiv = {
   role:      "Aspiring Software Engineer",
-  education: "B.Tech in Artificial Intelligence @ SVNIT Surat (3rd year)",
+  education: "B.Tech in Artificial Intelligence @ SVNIT Surat · 3rd year · Batch of '28",
   builds:    ["Full-stack web apps", "Cross-device Android ↔ Windows tools", "AI agents", "ML research"],
+  ml:        ["Imbalanced learning & oversampling", "Model calibration & evaluation", "Multi-agent LLM systems"],
   stack:     ["TypeScript", "Python", "Kotlin", "Dart", "C++"],
   currently: "Shipping realtime apps & experimenting with multi-agent LLM systems",
+  portfolio: "https://parthiv-dave.vercel.app",
+  lookingFor:"SWE / ML internship — Summer 2027 🚀",
   funFact:   "I'd rather build the app than install one 🛠️",
 };
 ```
@@ -132,15 +137,18 @@ open multiple screens, sync clipboard and move files at full speed over **USB, W
   </picture>
 </p>
 
-<!--
 ### 🤝 Connect
-Uncomment and fill in your links:
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://leetcode.com/YOUR-ID"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://parthiv-dave.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/parthiv-dave"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://x.com/parthivdave_176"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+  <a href="mailto:parthivdave082@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/parthiv_dave/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="https://codeforces.com/profile/parthiv_dave"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
 </p>
--->
+
+<p align="center"><b>💼 Open to SWE / ML internships for Summer 2027 — <a href="mailto:parthivdave082@gmail.com">let's talk!</a></b></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer"/>
