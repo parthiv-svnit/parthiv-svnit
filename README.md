@@ -125,16 +125,7 @@ open multiple screens, sync clipboard and move files at full speed over **USB, W
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="stats"/>
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="top languages by commit"/>
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="top languages by repo"/>
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="commit time"/>
+  <img src="./assets/dashboard.svg" width="100%" alt="GitHub stats dashboard: 3D contribution calendar, stats, top languages and commit times"/>
 </p>
 
 ---

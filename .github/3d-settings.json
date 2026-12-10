@@ -1,0 +1,14 @@
+{
+  "type": "rainbow",
+  "fileName": "profile-custom-tokyonight.svg",
+  "backgroundColor": "#1a1b27",
+  "foregroundColor": "#a9b1d6",
+  "strongColor": "#70a5fd",
+  "weakColor": "#38bdae",
+  "radarColor": "#bf91f3",
+  "growingAnimation": true,
+  "saturation": "60%",
+  "contribLightness": ["22%", "32%", "40%", "48%", "58%"],
+  "duration": "10s",
+  "hueRatio": -7
+}
