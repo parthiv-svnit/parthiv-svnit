@@ -20,12 +20,12 @@
 
 ## 👋 About Me
 
-I'm **Parthiv**, a 3rd-year **B.Tech in Artificial Intelligence** student at **SVNIT Surat** (batch of '28). I like turning ideas into apps people actually use, from realtime web apps to tools that make a phone and a PC work as one.
+I'm **Parthiv**, an AI undergrad at **SVNIT Surat** (batch of '28) who builds software end to end: the backend, the interface and the model in between. Most of my projects start with *"why doesn't this exist yet?"*, like a music app that plays in sync on every device in the room, or a way to use a phone and a PC as one machine.
 
-- 💻 **Software engineering:** full-stack, realtime and cross-device apps
-- 🤖 **ML & AI:** imbalanced learning, model calibration, multi-agent LLM systems
-- 🔭 **Currently building:** [Spoty-Fire](https://github.com/parthiv-svnit/spoty-fire) and [Ecosystem](https://github.com/parthiv-svnit/my_ecosystem)
-- 💼 **Looking for:** SWE / ML internships for **Summer 2027** · [portfolio ↗](https://parthiv-dave.vercel.app/)
+- 💻 **Engineering:** full-stack web (Next.js, React, Node), Android & Flutter, realtime systems
+- 🤖 **AI / ML:** multi-agent LLM systems, imbalanced learning, model calibration
+- ⚙️ **What I care about:** software that feels fast and native, on any device
+- 💼 **Open to:** SWE / ML internships for **Summer 2027** · [portfolio ↗](https://parthiv-dave.vercel.app/)
 
 <br/>
 
@@ -106,8 +106,6 @@ Use your **Android phone and Windows PC as one setup**: see and control either d
   <a href="https://www.linkedin.com/in/parthiv-dave"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://x.com/parthivdave_176"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
   <a href="mailto:parthivdave082@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/parthiv_dave/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="https://codeforces.com/profile/parthiv_dave"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
 </p>
 
 <p align="center"><b>💼 Open to SWE / ML internships for Summer 2027 — <a href="mailto:parthivdave082@gmail.com">let's talk!</a></b></p>
