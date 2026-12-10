@@ -18,25 +18,38 @@
 
 ---
 
-### 👋 Hey, I'm Parthiv
+## 👋 About Me
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+- 🎓 **B.Tech in Artificial Intelligence** @ SVNIT Surat, 3rd year (batch of '28)
+- 💻 Aspiring **Software Engineer**: full-stack, realtime & cross-device apps
+- 🤖 Into **ML & AI agents**: imbalanced learning, calibration, multi-agent LLMs
+- 🔭 Currently shipping **Spoty-Fire** & **Ecosystem**
+- 🌐 Portfolio: **[parthiv-dave.vercel.app](https://parthiv-dave.vercel.app/)**
+- 💼 **Open to SWE / ML internships, Summer 2027**
+
+</td>
+<td width="45%" valign="top">
 
 ```ts
 const parthiv = {
-  role:      "Aspiring Software Engineer",
-  education: "B.Tech in Artificial Intelligence @ SVNIT Surat · 3rd year · Batch of '28",
-  builds:    ["Full-stack web apps", "Cross-device Android ↔ Windows tools", "AI agents", "ML research"],
-  ml:        ["Imbalanced learning & oversampling", "Model calibration & evaluation", "Multi-agent LLM systems"],
-  stack:     ["TypeScript", "Python", "Kotlin", "Dart", "C++"],
-  currently: "Shipping realtime apps & experimenting with multi-agent LLM systems",
-  portfolio: "https://parthiv-dave.vercel.app",
-  lookingFor:"SWE / ML internship — Summer 2027 🚀",
-  funFact:   "I'd rather build the app than install one 🛠️",
+  role:  "SWE · Full-Stack · AI/ML",
+  stack: ["TS", "Python", "Kotlin",
+          "Dart", "C++"],
+  focus: ["realtime apps",
+          "AI agents", "ML research"],
+  motto: "build it, ship it 🛠️",
 };
 ```
 
----
+</td>
+</tr>
+</table>
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
@@ -84,50 +97,49 @@ open multiple screens, sync clipboard and move files at full speed over **USB, W
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-**Languages**
-<p>
+<p align="center"><b>Languages</b><br/><br/>
   <img src="https://skillicons.dev/icons?i=ts,js,py,kotlin,dart,cpp,c,html,css&theme=dark" />
 </p>
 
-**Frameworks & Libraries**
-<p>
+<p align="center"><b>Frameworks & Libraries</b><br/><br/>
   <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,flutter,androidstudio,electron,qt,sklearn&theme=dark" />
 </p>
 
-**Data, DevOps & Tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,prisma,redis,docker,git,github,githubactions,vercel,cmake,latex,vscode&theme=dark" />
+<p align="center"><b>Data, DevOps & Tools</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,redis,docker,git,githubactions,vercel,cmake,latex,vscode&theme=dark" />
 </p>
 
-**AI / ML:** `CrewAI` · `LLM agents (Groq, Gemini, OpenAI, Ollama)` · `scikit-learn` · `HDBSCAN` · `pandas` · `NumPy`
+<p align="center"><b>AI / ML</b><br/><br/>
+  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logo=crewai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LLM_Agents-7C3AED?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
 
 ---
 
-### 📈 GitHub Stats
+## 📈 GitHub Stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="profile details"/>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
 </p>
 
 <p align="center">
   <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="stats"/>
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="most commit language"/>
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="top languages by commit"/>
 </p>
-
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="repos per language"/>
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="productive time"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=parthiv-svnit&theme=tokyonight&hide_border=true" alt="streak"/>
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="top languages by repo"/>
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="commit time"/>
 </p>
 
 ---
 
-### 🐍 Contribution Snake
+## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
@@ -137,7 +149,7 @@ open multiple screens, sync clipboard and move files at full speed over **USB, W
   </picture>
 </p>
 
-### 🤝 Connect
+## 🤝 Connect
 
 <p align="center">
   <a href="https://parthiv-dave.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
