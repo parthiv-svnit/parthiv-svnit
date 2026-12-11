@@ -36,7 +36,7 @@ I'm **Parthiv Dave**, an AI undergrad at **SVNIT Surat** (batch of '28) who buil
 
 A premium music streaming app with **YouTube Music–grade search**, real accounts and profiles, playlists and lyrics. Its **listen-together** mode keeps phones, laptops and speakers in sync to within a few milliseconds.
 
-- 🎧 Full YouTube Music catalogue with, played through a headless player that recovers when a video blocks embedding
+- 🎧 Full YouTube Music catalogue, played through a headless player that recovers when a video blocks embedding
 - 🔄 A standalone Socket.io sync server keeps every listener's playback aligned in real time
 - 🗄️ Accounts and playlists in PostgreSQL via Prisma, with a Redis cache and an in-memory fallback
 
