@@ -20,7 +20,7 @@
 
 ## 👋 About Me
 
-I'm **Parthiv**, an AI undergrad at **SVNIT Surat** (batch of '28) who builds software end to end: the backend, the interface and the model in between. Most of my projects start with *"why doesn't this exist yet?"*, like a music app that plays in sync on every device in the room, or a way to use a phone and a PC as one machine. I enjoy the hard parts most: realtime sync, low-latency streaming, and getting ML models to be not just accurate but trustworthy.
+I'm **Parthiv Dave**, an AI undergrad at **SVNIT Surat** (batch of '28) who builds software end to end: the backend, the interface and the model in between. Most of my projects start with *"why doesn't this exist yet?"*, like a music app that plays in sync on every device in the room, or a way to use a phone and a PC as one machine. I enjoy the hard parts most: realtime sync, low-latency streaming, and getting ML models to be not just accurate but trustworthy.
 
 - 💻 **Engineering:** full-stack web (Next.js, React, Node), Android (Kotlin) & Flutter, desktop apps, realtime systems with WebSockets
 - 🤖 **AI / ML:** multi-agent LLM systems, imbalanced learning, model calibration, statistical evaluation of ML methods
@@ -36,7 +36,7 @@ I'm **Parthiv**, an AI undergrad at **SVNIT Surat** (batch of '28) who builds so
 
 A premium music streaming app with **YouTube Music–grade search**, real accounts and profiles, playlists and lyrics. Its **listen-together** mode keeps phones, laptops and speakers in sync to within a few milliseconds.
 
-- 🎧 Full YouTube Music catalogue with no API key, played through a headless player that recovers when a video blocks embedding
+- 🎧 Full YouTube Music catalogue with, played through a headless player that recovers when a video blocks embedding
 - 🔄 A standalone Socket.io sync server keeps every listener's playback aligned in real time
 - 🗄️ Accounts and playlists in PostgreSQL via Prisma, with a Redis cache and an in-memory fallback
 
